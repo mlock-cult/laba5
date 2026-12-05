@@ -3,34 +3,34 @@
 #include <math.h> 
 
 //4.1.1
-//int isLeapYear(int year) {
-//	if (year % 400 == 0)
-//		return 1;
-//	if (year % 100 == 0)
-//		return 0;
-//	if (year % 4 == 0)
-//		return 1;
-//	return 0;
-//}
-//
-//void main() {
-//	int year_begin;
-//	int year_end;
-//	
-//	SetConsoleCP(1251);
-//	SetConsoleOutputCP(1251);
-//
-//	printf("Введите начало и конец \nинтервала в годах: ");
-//	scanf_s("%d%d", &year_begin, &year_end);
-//
-//	int num = year_begin;
-//
-//	do {
-//		if (isLeapYear(num))
-//			printf("%d\t", num);
-//		num++;
-//	} while (num <= year_end);
-//}
+int isLeapYear(int year) {
+	if (year % 400 == 0)
+		return 1;
+	if (year % 100 == 0)
+		return 0;
+	if (year % 4 == 0)
+		return 1;
+	return 0;
+}
+
+void main() {
+	int year_begin;
+	int year_end;
+	
+	SetConsoleCP(1251);
+	SetConsoleOutputCP(1251);
+
+	printf("Введите начало и конец \nинтервала в годах: ");
+	scanf_s("%d%d", &year_begin, &year_end);
+
+	int num = year_begin;
+
+	do {
+		if (isLeapYear(num))
+			printf("%d\t", num);
+		num++;
+	} while (num <= year_end);
+}
 
 
 //4.1.2
@@ -506,181 +506,181 @@
 
 
 //4.2.3
-#define BYTE_TO_BIT(b)       ((b) * 8)
-#define BIT_TO_BYTE(b)       ((b) / 8.0)
-#define KB_TO_BYTE(k)        ((k) * 1024)
-#define BYTE_TO_KB(b)        ((b) / 1024.0)
-#define MB_TO_KB(m)          ((m) * 1024)
-#define KB_TO_MB(k)          ((k) / 1024.0)
-#define GB_TO_MB(g)          ((g) * 1024)
-#define MB_TO_GB(m)          ((m) / 1024.0)
-#define TB_TO_GB(t)          ((t) * 1024)
-#define GB_TO_TB(g)          ((g) / 1024.0)
-#define BYTE_TO_MB(b)        ((b) / 1048576.0)
-#define MB_TO_BYTE(m)        ((m) * 1048576)
-#define GB_TO_BYTE(g)        ((g) * 1073741824.0)
-#define BYTE_TO_GB(b)        ((b) / 1073741824.0)
-#define GBIT_TO_MBIT(g)      ((g) * 1024)
-#define MBIT_TO_GBIT(m)      ((m) / 1024.0)
-#define BYTE_TO_KBIT(b)      ((b) / 128.0)
-#define KBIT_TO_BYTE(k)      ((k) * 128)
-
-void main() {
-	int choice;
-	double x;
-
-	SetConsoleCP(1251);
-	SetConsoleOutputCP(1251);
-
-	printf("Конвертер единиц информации\n");
-	printf("Выберите перевод:\n");
-	printf("  1  - Байты -> Биты\n");
-	printf("  2  - Биты -> Байты\n");
-	printf("  3  - Килобайты -> Байты\n");
-	printf("  4  - Байты -> Килобайты\n");
-	printf("  5  - Мегабайты -> Килобайты\n");
-	printf("  6  - Килобайты -> Мегабайты\n");
-	printf("  7  - Гигабайты -> Мегабайты\n");
-	printf("  8  - Мегабайты -> Гигабайты\n");
-	printf("  9  - Терабайты -> Гигабайты\n");
-	printf(" 10  - Гигабайты -> Терабайты\n");
-	printf(" 11  - Байты -> Мегабайты\n");
-	printf(" 12  - Мегабайты -> Байты\n");
-	printf(" 13  - Гигабайты -> Байты\n");
-	printf(" 14  - Байты -> Гигабайты\n");
-	printf(" 15  - Килобайты -> Мегабайты\n");
-	printf(" 16  - Мегабайты -> Килобайты\n");
-	printf(" 17  - Гигабиты -> Мегабиты\n");
-	printf(" 18  - Мегабиты -> Гигабиты\n");
-	printf(" 19  - Байты -> Килобиты\n");
-	printf(" 20  - Килобиты -> Байты\n");
-	printf("Ваш выбор: ");
-	scanf_s("%d", &choice);
-
-	switch (choice) {
-
-	case 1:
-		printf("Введите байты: ");
-		scanf_s("%lf", &x);
-		printf("Биты: %.4f\n", BYTE_TO_BIT(x));
-		break;
-
-	case 2:
-		printf("Введите биты: ");
-		scanf_s("%lf", &x);
-		printf("Байты: %.4f\n", BIT_TO_BYTE(x));
-		break;
-
-	case 3:
-		printf("Введите килобайты: ");
-		scanf_s("%lf", &x);
-		printf("Байты: %.4f\n", KB_TO_BYTE(x));
-		break;
-
-	case 4:
-		printf("Введите байты: ");
-		scanf_s("%lf", &x);
-		printf("Килобайты: %.4f\n", BYTE_TO_KB(x));
-		break;
-
-	case 5:
-		printf("Введите мегабайты: ");
-		scanf_s("%lf", &x);
-		printf("Килобайты: %.4f\n", MB_TO_KB(x));
-		break;
-
-	case 6:
-		printf("Введите килобайты: ");
-		scanf_s("%lf", &x);
-		printf("Мегабайты: %.4f\n", KB_TO_MB(x));
-		break;
-
-	case 7:
-		printf("Введите гигабайты: ");
-		scanf_s("%lf", &x);
-		printf("Мегабайты: %.4f\n", GB_TO_MB(x));
-		break;
-
-	case 8:
-		printf("Введите мегабайты: ");
-		scanf_s("%lf", &x);
-		printf("Гигабайты: %.4f\n", MB_TO_GB(x));
-		break;
-
-	case 9:
-		printf("Введите терабайты: ");
-		scanf_s("%lf", &x);
-		printf("Гигабайты: %.4f\n", TB_TO_GB(x));
-		break;
-
-	case 10:
-		printf("Введите гигабайты: ");
-		scanf_s("%lf", &x);
-		printf("Терабайты: %.4f\n", GB_TO_TB(x));
-		break;
-
-	case 11:
-		printf("Введите байты: ");
-		scanf_s("%lf", &x);
-		printf("Мегабайты: %.4f\n", BYTE_TO_MB(x));
-		break;
-
-	case 12:
-		printf("Введите мегабайты: ");
-		scanf_s("%lf", &x);
-		printf("Байты: %.4f\n", MB_TO_BYTE(x));
-		break;
-
-	case 13:
-		printf("Введите гигабайты: ");
-		scanf_s("%lf", &x);
-		printf("Байты: %.4f\n", GB_TO_BYTE(x));
-		break;
-
-	case 14:
-		printf("Введите байты: ");
-		scanf_s("%lf", &x);
-		printf("Гигабайты: %.4f\n", BYTE_TO_GB(x));
-		break;
-
-	case 15:
-		printf("Введите килобайты: ");
-		scanf_s("%lf", &x);
-		printf("Мегабайты: %.4f\n", KB_TO_MB(x));
-		break;
-
-	case 16:
-		printf("Введите мегабайты: ");
-		scanf_s("%lf", &x);
-		printf("Килобайты: %.4f\n", MB_TO_KB(x));
-		break;
-
-	case 17:
-		printf("Введите гигабиты: ");
-		scanf_s("%lf", &x);
-		printf("Мегабиты: %.4f\n", GBIT_TO_MBIT(x));
-		break;
-
-	case 18:
-		printf("Введите мегабиты: ");
-		scanf_s("%lf", &x);
-		printf("Гигабиты: %.4f\n", MBIT_TO_GBIT(x));
-		break;
-
-	case 19:
-		printf("Введите байты: ");
-		scanf_s("%lf", &x);
-		printf("Килобиты: %.4f\n", BYTE_TO_KBIT(x));
-		break;
-
-	case 20:
-		printf("Введите килобиты: ");
-		scanf_s("%lf", &x);
-		printf("Байты: %.4f\n", KBIT_TO_BYTE(x));
-		break;
-
-	default:
-		printf("Неверный номер. Введите от 1 до 20.\n");
-		break;
-	}
-}
+//#define BYTE_TO_BIT(b)       ((b) * 8)
+//#define BIT_TO_BYTE(b)       ((b) / 8.0)
+//#define KB_TO_BYTE(k)        ((k) * 1024)
+//#define BYTE_TO_KB(b)        ((b) / 1024.0)
+//#define MB_TO_KB(m)          ((m) * 1024)
+//#define KB_TO_MB(k)          ((k) / 1024.0)
+//#define GB_TO_MB(g)          ((g) * 1024)
+//#define MB_TO_GB(m)          ((m) / 1024.0)
+//#define TB_TO_GB(t)          ((t) * 1024)
+//#define GB_TO_TB(g)          ((g) / 1024.0)
+//#define BYTE_TO_MB(b)        ((b) / 1048576.0)
+//#define MB_TO_BYTE(m)        ((m) * 1048576)
+//#define GB_TO_BYTE(g)        ((g) * 1073741824.0)
+//#define BYTE_TO_GB(b)        ((b) / 1073741824.0)
+//#define GBIT_TO_MBIT(g)      ((g) * 1024)
+//#define MBIT_TO_GBIT(m)      ((m) / 1024.0)
+//#define BYTE_TO_KBIT(b)      ((b) / 128.0)
+//#define KBIT_TO_BYTE(k)      ((k) * 128)
+//
+//void main() {
+//	int choice;
+//	double x;
+//
+//	SetConsoleCP(1251);
+//	SetConsoleOutputCP(1251);
+//
+//	printf("Конвертер единиц информации\n");
+//	printf("Выберите перевод:\n");
+//	printf("  1  - Байты -> Биты\n");
+//	printf("  2  - Биты -> Байты\n");
+//	printf("  3  - Килобайты -> Байты\n");
+//	printf("  4  - Байты -> Килобайты\n");
+//	printf("  5  - Мегабайты -> Килобайты\n");
+//	printf("  6  - Килобайты -> Мегабайты\n");
+//	printf("  7  - Гигабайты -> Мегабайты\n");
+//	printf("  8  - Мегабайты -> Гигабайты\n");
+//	printf("  9  - Терабайты -> Гигабайты\n");
+//	printf(" 10  - Гигабайты -> Терабайты\n");
+//	printf(" 11  - Байты -> Мегабайты\n");
+//	printf(" 12  - Мегабайты -> Байты\n");
+//	printf(" 13  - Гигабайты -> Байты\n");
+//	printf(" 14  - Байты -> Гигабайты\n");
+//	printf(" 15  - Килобайты -> Мегабайты\n");
+//	printf(" 16  - Мегабайты -> Килобайты\n");
+//	printf(" 17  - Гигабиты -> Мегабиты\n");
+//	printf(" 18  - Мегабиты -> Гигабиты\n");
+//	printf(" 19  - Байты -> Килобиты\n");
+//	printf(" 20  - Килобиты -> Байты\n");
+//	printf("Ваш выбор: ");
+//	scanf_s("%d", &choice);
+//
+//	switch (choice) {
+//
+//	case 1:
+//		printf("Введите байты: ");
+//		scanf_s("%lf", &x);
+//		printf("Биты: %.4f\n", BYTE_TO_BIT(x));
+//		break;
+//
+//	case 2:
+//		printf("Введите биты: ");
+//		scanf_s("%lf", &x);
+//		printf("Байты: %.4f\n", BIT_TO_BYTE(x));
+//		break;
+//
+//	case 3:
+//		printf("Введите килобайты: ");
+//		scanf_s("%lf", &x);
+//		printf("Байты: %.4f\n", KB_TO_BYTE(x));
+//		break;
+//
+//	case 4:
+//		printf("Введите байты: ");
+//		scanf_s("%lf", &x);
+//		printf("Килобайты: %.4f\n", BYTE_TO_KB(x));
+//		break;
+//
+//	case 5:
+//		printf("Введите мегабайты: ");
+//		scanf_s("%lf", &x);
+//		printf("Килобайты: %.4f\n", MB_TO_KB(x));
+//		break;
+//
+//	case 6:
+//		printf("Введите килобайты: ");
+//		scanf_s("%lf", &x);
+//		printf("Мегабайты: %.4f\n", KB_TO_MB(x));
+//		break;
+//
+//	case 7:
+//		printf("Введите гигабайты: ");
+//		scanf_s("%lf", &x);
+//		printf("Мегабайты: %.4f\n", GB_TO_MB(x));
+//		break;
+//
+//	case 8:
+//		printf("Введите мегабайты: ");
+//		scanf_s("%lf", &x);
+//		printf("Гигабайты: %.4f\n", MB_TO_GB(x));
+//		break;
+//
+//	case 9:
+//		printf("Введите терабайты: ");
+//		scanf_s("%lf", &x);
+//		printf("Гигабайты: %.4f\n", TB_TO_GB(x));
+//		break;
+//
+//	case 10:
+//		printf("Введите гигабайты: ");
+//		scanf_s("%lf", &x);
+//		printf("Терабайты: %.4f\n", GB_TO_TB(x));
+//		break;
+//
+//	case 11:
+//		printf("Введите байты: ");
+//		scanf_s("%lf", &x);
+//		printf("Мегабайты: %.4f\n", BYTE_TO_MB(x));
+//		break;
+//
+//	case 12:
+//		printf("Введите мегабайты: ");
+//		scanf_s("%lf", &x);
+//		printf("Байты: %.4f\n", MB_TO_BYTE(x));
+//		break;
+//
+//	case 13:
+//		printf("Введите гигабайты: ");
+//		scanf_s("%lf", &x);
+//		printf("Байты: %.4f\n", GB_TO_BYTE(x));
+//		break;
+//
+//	case 14:
+//		printf("Введите байты: ");
+//		scanf_s("%lf", &x);
+//		printf("Гигабайты: %.4f\n", BYTE_TO_GB(x));
+//		break;
+//
+//	case 15:
+//		printf("Введите килобайты: ");
+//		scanf_s("%lf", &x);
+//		printf("Мегабайты: %.4f\n", KB_TO_MB(x));
+//		break;
+//
+//	case 16:
+//		printf("Введите мегабайты: ");
+//		scanf_s("%lf", &x);
+//		printf("Килобайты: %.4f\n", MB_TO_KB(x));
+//		break;
+//
+//	case 17:
+//		printf("Введите гигабиты: ");
+//		scanf_s("%lf", &x);
+//		printf("Мегабиты: %.4f\n", GBIT_TO_MBIT(x));
+//		break;
+//
+//	case 18:
+//		printf("Введите мегабиты: ");
+//		scanf_s("%lf", &x);
+//		printf("Гигабиты: %.4f\n", MBIT_TO_GBIT(x));
+//		break;
+//
+//	case 19:
+//		printf("Введите байты: ");
+//		scanf_s("%lf", &x);
+//		printf("Килобиты: %.4f\n", BYTE_TO_KBIT(x));
+//		break;
+//
+//	case 20:
+//		printf("Введите килобиты: ");
+//		scanf_s("%lf", &x);
+//		printf("Байты: %.4f\n", KBIT_TO_BYTE(x));
+//		break;
+//
+//	default:
+//		printf("Неверный номер. Введите от 1 до 20.\n");
+//		break;
+//	}
+//}
