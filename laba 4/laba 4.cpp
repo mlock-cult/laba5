@@ -3,66 +3,66 @@
 #include <math.h> 
 
 //4.1.1
-int isLeapYear(int year) {
-	if (year % 400 == 0)
-		return 1;
-	if (year % 100 == 0)
-		return 0;
-	if (year % 4 == 0)
-		return 1;
-	return 0;
-}
-
-void main() {
-	int year_begin;
-	int year_end;
-	
-	SetConsoleCP(1251);
-	SetConsoleOutputCP(1251);
-
-	printf("Введите начало и конец \nинтервала в годах: ");
-	scanf_s("%d%d", &year_begin, &year_end);
-
-	int num = year_begin;
-
-	do {
-		if (isLeapYear(num))
-			printf("%d\t", num);
-		num++;
-	} while (num <= year_end);
-}
-
-
-//4.1.2
-//int isPrime(int num) {
-//	if (num < 4) return 1;
-//	
-//	int i = 2;
-//	do {
-//		if (num % i == 0)
-//			return 0;
-//		i++;
-//	} while (i < num);
-//	return 1;
+//int isLeapYear(int year) {
+//	if (year % 400 == 0)
+//		return 1;
+//	if (year % 100 == 0)
+//		return 0;
+//	if (year % 4 == 0)
+//		return 1;
+//	return 0;
 //}
 //
 //void main() {
-//	int fs_num;
-//	int ls_num;
+//	int year_begin;
+//	int year_end;
 //	
 //	SetConsoleCP(1251);
 //	SetConsoleOutputCP(1251);
 //
-//	printf("Введите 2 числа (начало и конец): ");
-//	scanf_s("%d%d", &fs_num, &ls_num);
+//	printf("Введите начало и конец \nинтервала в годах: ");
+//	scanf_s("%d%d", &year_begin, &year_end);
 //
-//	int n = fs_num;
+//	int num = year_begin;
+//
 //	do {
-//		if (isPrime(n))
-//			printf("%d\t", n);
-//		n++;
-//	} while (n <= ls_num);
+//		if (isLeapYear(num))
+//			printf("%d\t", num);
+//		num++;
+//	} while (num <= year_end);
 //}
+
+
+//4.1.2
+int isPrime(int num) {
+	if (num < 4) return 1;
+	
+	int i = 2;
+	do {
+		if (num % i == 0)
+			return 0;
+		i++;
+	} while (i < num);
+	return 1;
+}
+
+void main() {
+	int fs_num;
+	int ls_num;
+	
+	SetConsoleCP(1251);
+	SetConsoleOutputCP(1251);
+
+	printf("Введите 2 числа (начало и конец): ");
+	scanf_s("%d%d", &fs_num, &ls_num);
+
+	int n = fs_num;
+	do {
+		if (isPrime(n))
+			printf("%d\t", n);
+		n++;
+	} while (n <= ls_num);
+}
 
 //4.1.3
 //int sumDigits(int number) {
