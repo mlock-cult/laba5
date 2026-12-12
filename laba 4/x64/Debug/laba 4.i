@@ -1,4 +1,4 @@
-#line 1 "C:\\Users\\USER\\Desktop\\политех работы\\ОАП\\laba 4\\laba 4\\laba 4.cpp"
+#line 1 "C:\\Users\\USER\\Desktop\\laba5\\laba 4\\laba 4.cpp"
 #pragma external_header(push)
 #line 1 "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h"
 
@@ -10769,7 +10769,7 @@ __declspec(deprecated("This function or variable may be unsafe. Consider using "
 #pragma warning(pop) 
 #line 2449 "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\stdio.h"
 #pragma external_header(pop)
-#line 2 "C:\\Users\\USER\\Desktop\\политех работы\\ОАП\\laba 4\\laba 4\\laba 4.cpp"
+#line 2 "C:\\Users\\USER\\Desktop\\laba5\\laba 4\\laba 4.cpp"
 #pragma external_header(push)
 #line 1 "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um\\Windows.h"
 #pragma external_header(push)
@@ -325339,7 +325339,7 @@ BOOL __stdcall ImmDisableLegacyIME(void);
 #line 276 "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\um\\Windows.h"
 
 #pragma external_header(pop)
-#line 3 "C:\\Users\\USER\\Desktop\\политех работы\\ОАП\\laba 4\\laba 4\\laba 4.cpp"
+#line 3 "C:\\Users\\USER\\Desktop\\laba5\\laba 4\\laba 4.cpp"
 #pragma external_header(push)
 #line 1 "C:\\Program Files (x86)\\Windows Kits\\10\\Include\\10.0.26100.0\\ucrt\\math.h"
 
@@ -326394,687 +326394,687 @@ extern "C++"
 
 
 #pragma external_header(pop)
-#line 4 "C:\\Users\\USER\\Desktop\\политех работы\\ОАП\\laba 4\\laba 4\\laba 4.cpp"
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+#line 4 "C:\\Users\\USER\\Desktop\\laba5\\laba 4\\laba 4.cpp"
+
+
+int isLeapYear(int year) {
+	if (year % 400 == 0)
+		return 1;
+	if (year % 100 == 0)
+		return 0;
+	if (year % 4 == 0)
+		return 1;
+	return 0;
+}
 
 void main() {
-	int choice;
-	double x;
-
+	int year_begin;
+	int year_end;
+	
 	SetConsoleCP(1251);
 	SetConsoleOutputCP(1251);
 
-	printf("Конвертер единиц информации\n");
-	printf("Выберите перевод:\n");
-	printf("  1  - Байты -> Биты\n");
-	printf("  2  - Биты -> Байты\n");
-	printf("  3  - Килобайты -> Байты\n");
-	printf("  4  - Байты -> Килобайты\n");
-	printf("  5  - Мегабайты -> Килобайты\n");
-	printf("  6  - Килобайты -> Мегабайты\n");
-	printf("  7  - Гигабайты -> Мегабайты\n");
-	printf("  8  - Мегабайты -> Гигабайты\n");
-	printf("  9  - Терабайты -> Гигабайты\n");
-	printf(" 10  - Гигабайты -> Терабайты\n");
-	printf(" 11  - Байты -> Мегабайты\n");
-	printf(" 12  - Мегабайты -> Байты\n");
-	printf(" 13  - Гигабайты -> Байты\n");
-	printf(" 14  - Байты -> Гигабайты\n");
-	printf(" 15  - Килобайты -> Мегабайты\n");
-	printf(" 16  - Мегабайты -> Килобайты\n");
-	printf(" 17  - Гигабиты -> Мегабиты\n");
-	printf(" 18  - Мегабиты -> Гигабиты\n");
-	printf(" 19  - Байты -> Килобиты\n");
-	printf(" 20  - Килобиты -> Байты\n");
-	printf("Ваш выбор: ");
-	scanf_s("%d", &choice);
+	printf("Введите начало и конец \nинтервала в годах: ");
+	scanf_s("%d%d", &year_begin, &year_end);
 
-	switch (choice) {
+	int num = year_begin;
 
-	case 1:
-		printf("Введите байты: ");
-		scanf_s("%lf", &x);
-		printf("Биты: %.4f\n", ((x) * 8));
-		break;
-
-	case 2:
-		printf("Введите биты: ");
-		scanf_s("%lf", &x);
-		printf("Байты: %.4f\n", ((x) / 8.0));
-		break;
-
-	case 3:
-		printf("Введите килобайты: ");
-		scanf_s("%lf", &x);
-		printf("Байты: %.4f\n", ((x) * 1024));
-		break;
-
-	case 4:
-		printf("Введите байты: ");
-		scanf_s("%lf", &x);
-		printf("Килобайты: %.4f\n", ((x) / 1024.0));
-		break;
-
-	case 5:
-		printf("Введите мегабайты: ");
-		scanf_s("%lf", &x);
-		printf("Килобайты: %.4f\n", ((x) * 1024));
-		break;
-
-	case 6:
-		printf("Введите килобайты: ");
-		scanf_s("%lf", &x);
-		printf("Мегабайты: %.4f\n", ((x) / 1024.0));
-		break;
-
-	case 7:
-		printf("Введите гигабайты: ");
-		scanf_s("%lf", &x);
-		printf("Мегабайты: %.4f\n", ((x) * 1024));
-		break;
-
-	case 8:
-		printf("Введите мегабайты: ");
-		scanf_s("%lf", &x);
-		printf("Гигабайты: %.4f\n", ((x) / 1024.0));
-		break;
-
-	case 9:
-		printf("Введите терабайты: ");
-		scanf_s("%lf", &x);
-		printf("Гигабайты: %.4f\n", ((x) * 1024));
-		break;
-
-	case 10:
-		printf("Введите гигабайты: ");
-		scanf_s("%lf", &x);
-		printf("Терабайты: %.4f\n", ((x) / 1024.0));
-		break;
-
-	case 11:
-		printf("Введите байты: ");
-		scanf_s("%lf", &x);
-		printf("Мегабайты: %.4f\n", ((x) / 1048576.0));
-		break;
-
-	case 12:
-		printf("Введите мегабайты: ");
-		scanf_s("%lf", &x);
-		printf("Байты: %.4f\n", ((x) * 1048576));
-		break;
-
-	case 13:
-		printf("Введите гигабайты: ");
-		scanf_s("%lf", &x);
-		printf("Байты: %.4f\n", ((x) * 1073741824.0));
-		break;
-
-	case 14:
-		printf("Введите байты: ");
-		scanf_s("%lf", &x);
-		printf("Гигабайты: %.4f\n", ((x) / 1073741824.0));
-		break;
-
-	case 15:
-		printf("Введите килобайты: ");
-		scanf_s("%lf", &x);
-		printf("Мегабайты: %.4f\n", ((x) / 1024.0));
-		break;
-
-	case 16:
-		printf("Введите мегабайты: ");
-		scanf_s("%lf", &x);
-		printf("Килобайты: %.4f\n", ((x) * 1024));
-		break;
-
-	case 17:
-		printf("Введите гигабиты: ");
-		scanf_s("%lf", &x);
-		printf("Мегабиты: %.4f\n", ((x) * 1024));
-		break;
-
-	case 18:
-		printf("Введите мегабиты: ");
-		scanf_s("%lf", &x);
-		printf("Гигабиты: %.4f\n", ((x) / 1024.0));
-		break;
-
-	case 19:
-		printf("Введите байты: ");
-		scanf_s("%lf", &x);
-		printf("Килобиты: %.4f\n", ((x) / 128.0));
-		break;
-
-	case 20:
-		printf("Введите килобиты: ");
-		scanf_s("%lf", &x);
-		printf("Байты: %.4f\n", ((x) * 128));
-		break;
-
-	default:
-		printf("Неверный номер. Введите от 1 до 20.\n");
-		break;
-	}
+	do {
+		if (isLeapYear(num))
+			printf("%d\t", num);
+		num++;
+	} while (num <= year_end);
 }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
